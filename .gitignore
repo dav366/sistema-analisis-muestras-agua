@@ -1,0 +1,36 @@
+
+# Archivos compilados y ejecutables
+build/
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*~
+
+# Archivos de depuración
+*.gcda
+*.gcno
+*.profraw
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
