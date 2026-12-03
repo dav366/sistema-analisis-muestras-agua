@@ -20,14 +20,22 @@ static int texto_valido(const char *texto, size_t capacidad) {
         return 0;
     }
 
-    const char *fin = memchr(texto, '\0', capacidad);
+    size_t longitud = 0;
 
-    if (fin == NULL) {
+    /* Busca el terminador sin superar la capacidad disponible. */
+    while (longitud < capacidad && texto[longitud] != '\0') {
+        longitud++;
+    }
+
+    /* Rechaza textos que no estén terminados dentro de su capacidad. */
+    if (longitud == capacidad) {
         return 0;
     }
 
-    for (const char *actual = texto; actual < fin; actual++) {
-        if (!isspace((unsigned char)*actual)) {
+    /* Comprueba que exista al menos un carácter que no sea un espacio. */
+    for (size_t i = 0; i < longitud; i++) {
+
+        if (!isspace((unsigned char)texto[i])) {
             return 1;
         }
     }

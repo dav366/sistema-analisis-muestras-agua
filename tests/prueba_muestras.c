@@ -4,6 +4,22 @@
 
 #include "../src/muestras.h"
 
+/* Contadores de resultados de las pruebas. */
+static int aprobadas = 0;
+static int fallidas = 0;
+
+/* Comprueba una condición y registra su resultado. */
+static void verificar(const char *descripcion, int condicion) {
+
+    if (condicion) {
+        printf("[OK] %s\n", descripcion);
+        aprobadas++;
+    } else {
+        printf("[ERROR] %s\n", descripcion);
+        fallidas++;
+    }
+}
+
 /* Verifica las funciones de administración de muestras. */
 int main(void) {
 
@@ -47,71 +63,77 @@ int main(void) {
         muestras, &cantidad, &primera
     );
 
-    printf("Registro de primera muestra: %s\n",
-           resultado == MUESTRAS_OK ? "CORRECTO" : "ERROR");
+    verificar("Registro de primera muestra",
+              resultado == MUESTRAS_OK && cantidad == 1);
 
     /* Registra la segunda muestra. */
     resultado = muestras_registrar(
         muestras, &cantidad, &segunda
     );
 
-    printf("Registro de segunda muestra: %s\n",
-           resultado == MUESTRAS_OK ? "CORRECTO" : "ERROR");
+    verificar("Registro de segunda muestra",
+              resultado == MUESTRAS_OK && cantidad == 2);
 
     /* Comprueba el rechazo de códigos duplicados. */
     resultado = muestras_registrar(
         muestras, &cantidad, &duplicada
     );
 
-    printf("Rechazo de codigo duplicado: %s\n",
-           resultado == MUESTRAS_CODIGO_DUPLICADO ?
-           "CORRECTO" : "ERROR");
+    verificar("Rechazo de codigo duplicado",
+              resultado == MUESTRAS_CODIGO_DUPLICADO &&
+              cantidad == 2);
 
     /* Comprueba el rechazo de datos inválidos. */
     resultado = muestras_registrar(
         muestras, &cantidad, &invalida
     );
 
-    printf("Rechazo de muestra invalida: %s\n",
-           resultado == MUESTRAS_DATOS_INVALIDOS ?
-           "CORRECTO" : "ERROR");
+    verificar("Rechazo de muestra invalida",
+              resultado == MUESTRAS_DATOS_INVALIDOS &&
+              cantidad == 2);
 
     /* Busca una muestra registrada. */
     const Muestra *encontrada = muestras_buscar(
         muestras, cantidad, "M-001"
     );
 
-    printf("Busqueda de muestra existente: %s\n",
-           encontrada != NULL ? "CORRECTO" : "ERROR");
+    verificar("Busqueda de muestra existente",
+              encontrada != NULL);
 
     /* Busca una muestra que no está registrada. */
     encontrada = muestras_buscar(
         muestras, cantidad, "M-999"
     );
 
-    printf("Busqueda de muestra inexistente: %s\n",
-           encontrada == NULL ? "CORRECTO" : "ERROR");
+    verificar("Busqueda de muestra inexistente",
+              encontrada == NULL);
 
     /* Elimina una muestra registrada. */
     resultado = muestras_eliminar(
         muestras, &cantidad, "M-001"
     );
 
-    printf("Eliminacion de muestra existente: %s\n",
-           resultado == MUESTRAS_OK ? "CORRECTO" : "ERROR");
+    verificar("Eliminacion de muestra existente",
+              resultado == MUESTRAS_OK && cantidad == 1);
 
     /* Comprueba la eliminación de una muestra inexistente. */
     resultado = muestras_eliminar(
         muestras, &cantidad, "M-999"
     );
 
-    printf("Rechazo de eliminacion inexistente: %s\n",
-           resultado == MUESTRAS_NO_ENCONTRADA ?
-           "CORRECTO" : "ERROR");
+    verificar("Rechazo de eliminacion inexistente",
+              resultado == MUESTRAS_NO_ENCONTRADA &&
+              cantidad == 1);
 
-    /* Verifica la cantidad y reorganización del arreglo. */
-    printf("Cantidad final de muestras: %s\n",
-           cantidad == 1 ? "CORRECTA" : "ERROR");
+    /* Verifica que el arreglo conserve la muestra restante. */
+    verificar("Conservacion de la muestra restante",
+              strcmp(muestras[0].codigo, "M-002") == 0);
 
-    return 0;
+    /* Presenta el resumen de las pruebas. */
+    printf("\nResultados de las pruebas:\n");
+    printf("Aprobadas: %d\n", aprobadas);
+    printf("Fallidas: %d\n", fallidas);
+
+    /* Devuelve un código de error si alguna prueba falla. */
+    return fallidas == 0 ? 0 : 1;
 }
