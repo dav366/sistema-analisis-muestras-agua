@@ -33,13 +33,14 @@ const char *informes_fuente_texto(TipoFuenteAgua fuente);
 /* Devuelve el nombre del uso previsto. */
 const char *informes_uso_texto(UsoPrevisto uso);
 
-/* Devuelve el nombre de un parámetro. */
+/* Devuelve el nombre de un parametro. */
 const char *informes_parametro_texto(Parametro parametro);
 
 /* Muestra el informe completo por consola. */
 EstadoInformes informes_mostrar(
     const Muestra *muestra,
     const AnalisisMuestra *analisis,
+    const EvaluacionParametro evaluaciones[],
     const InformeDiagnostico *diagnostico
 );
 
@@ -48,10 +49,11 @@ EstadoInformes informes_guardar(
     const char *ruta,
     const Muestra *muestra,
     const AnalisisMuestra *analisis,
+    const EvaluacionParametro evaluaciones[],
     const InformeDiagnostico *diagnostico
 );
 
-/* Devuelve la descripción de un error del módulo. */
+/* Devuelve la descripcion de un error del modulo. */
 const char *informes_error_texto(EstadoInformes estado);
 
 
