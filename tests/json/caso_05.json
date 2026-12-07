@@ -1,0 +1,41 @@
+{
+    "caso": "caso_05",
+    "descripcion": "Solo se analizaron dos parametros.",
+    "resultados": [
+        {
+            "parametro": "PARAM_PH",
+            "valor": 7.2,
+            "unidad": "pH",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_TURBIDEZ",
+            "valor": 1.5,
+            "unidad": "NTU",
+            "estado": "ANALIZADO"
+        }
+    ],
+    "criterios": [
+        {
+            "parametro": "PARAM_PH",
+            "minimo": 6.5,
+            "maximo": 8.5,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_TURBIDEZ",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        }
+    ],
+    "esperado": {
+        "estado_general": "DIAGNOSTICO_INCOMPLETO",
+        "dentro_referencia": 2,
+        "fuera_referencia": 0,
+        "sin_referencia": 0,
+        "no_analizados": 20,
+        "no_aplicables": 0,
+        "total_evaluados": 2
+    }
+}

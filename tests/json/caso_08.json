@@ -1,0 +1,251 @@
+{
+    "caso": "caso_08",
+    "descripcion": "Evaluacion de parametros fisicoquimicos y quimicos.",
+    "resultados": [
+        {
+            "parametro": "PARAM_TEMPERATURA",
+            "valor": 25.0,
+            "unidad": "C",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_PH",
+            "valor": 7.2,
+            "unidad": "pH",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_TURBIDEZ",
+            "valor": 1.5,
+            "unidad": "NTU",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_OXIGENO_DISUELTO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_CONDUCTIVIDAD",
+            "valor": 10.0,
+            "unidad": "uS/cm",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_TDS",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_CALCIO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_MAGNESIO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_HIERRO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_COBRE",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_MERCURIO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_PLOMO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_ARSENICO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_ALUMINIO",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_CLORO_RESIDUAL",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_NITRATOS",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_SULFATOS",
+            "valor": 10.0,
+            "unidad": "mg/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_ECOLI",
+            "valor": 0,
+            "unidad": "UFC",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_COLIFORMES",
+            "valor": 0,
+            "unidad": "UFC",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_ENTEROCOCOS",
+            "valor": 0,
+            "unidad": "UFC",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_CIANOBACTERIAS",
+            "valor": 0,
+            "unidad": "celulas/mL",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_MICROCISTINAS",
+            "valor": 0,
+            "unidad": "ug/L",
+            "estado": "NO_APLICA"
+        }
+    ],
+    "criterios": [
+        {
+            "parametro": "PARAM_TEMPERATURA",
+            "minimo": 0.0,
+            "maximo": 50.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_PH",
+            "minimo": 6.5,
+            "maximo": 8.5,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_TURBIDEZ",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_OXIGENO_DISUELTO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_CONDUCTIVIDAD",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_TDS",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_CALCIO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_MAGNESIO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_HIERRO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_COBRE",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_MERCURIO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_PLOMO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_ARSENICO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_ALUMINIO",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_CLORO_RESIDUAL",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_NITRATOS",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_SULFATOS",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        }
+    ],
+    "esperado": {
+        "estado_general": "DIAGNOSTICO_COMPLETO",
+        "dentro_referencia": 17,
+        "fuera_referencia": 0,
+        "sin_referencia": 0,
+        "no_analizados": 0,
+        "no_aplicables": 5,
+        "total_evaluados": 17
+    }
+}

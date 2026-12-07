@@ -1,0 +1,179 @@
+{
+    "caso": "caso_09",
+    "descripcion": "Evaluacion de parametros microbiologicos.",
+    "resultados": [
+        {
+            "parametro": "PARAM_ECOLI",
+            "valor": 10.0,
+            "unidad": "UFC",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_COLIFORMES",
+            "valor": 10.0,
+            "unidad": "UFC",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_ENTEROCOCOS",
+            "valor": 10.0,
+            "unidad": "UFC",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_CIANOBACTERIAS",
+            "valor": 10.0,
+            "unidad": "celulas/mL",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_MICROCISTINAS",
+            "valor": 10.0,
+            "unidad": "ug/L",
+            "estado": "ANALIZADO"
+        },
+        {
+            "parametro": "PARAM_TEMPERATURA",
+            "valor": 0,
+            "unidad": "C",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_PH",
+            "valor": 0,
+            "unidad": "pH",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_TURBIDEZ",
+            "valor": 0,
+            "unidad": "NTU",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_OXIGENO_DISUELTO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_CONDUCTIVIDAD",
+            "valor": 0,
+            "unidad": "uS/cm",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_TDS",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_CALCIO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_MAGNESIO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_HIERRO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_COBRE",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_MERCURIO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_PLOMO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_ARSENICO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_ALUMINIO",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_CLORO_RESIDUAL",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_NITRATOS",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        },
+        {
+            "parametro": "PARAM_SULFATOS",
+            "valor": 0,
+            "unidad": "mg/L",
+            "estado": "NO_APLICA"
+        }
+    ],
+    "criterios": [
+        {
+            "parametro": "PARAM_ECOLI",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_COLIFORMES",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_ENTEROCOCOS",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_CIANOBACTERIAS",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        },
+        {
+            "parametro": "PARAM_MICROCISTINAS",
+            "minimo": 0.0,
+            "maximo": 100.0,
+            "fuente": "Criterio_simulado_pruebas"
+        }
+    ],
+    "esperado": {
+        "estado_general": "DIAGNOSTICO_COMPLETO",
+        "dentro_referencia": 5,
+        "fuera_referencia": 0,
+        "sin_referencia": 0,
+        "no_analizados": 0,
+        "no_aplicables": 17,
+        "total_evaluados": 5
+    }
+}
