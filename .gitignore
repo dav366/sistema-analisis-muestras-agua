@@ -37,3 +37,6 @@ Thumbs.db
 
 # Datos persistentes del sistema
 data/
+
+# Informes generados por el sistema
+informes/*.txt
