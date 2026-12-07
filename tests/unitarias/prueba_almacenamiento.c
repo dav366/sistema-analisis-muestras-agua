@@ -1,7 +1,7 @@
 
-#include "../src/almacenamiento.h"
-#include "../src/analisis.h"
-#include "../src/muestras.h"
+#include "../../src/almacenamiento.h"
+#include "../../src/analisis.h"
+#include "../../src/muestras.h"
 
 #include <stdio.h>
 #include <string.h>

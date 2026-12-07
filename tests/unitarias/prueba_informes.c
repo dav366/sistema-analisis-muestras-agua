@@ -2,9 +2,9 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "../src/informes.h"
-#include "../src/analisis.h"
-#include "../src/diagnostico.h"
+#include "../../src/informes.h"
+#include "../../src/analisis.h"
+#include "../../src/diagnostico.h"
 
 /* ============================================================
  *  SISTEMA DE ANALISIS DE MUESTRAS DE AGUA

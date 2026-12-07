@@ -1,6 +1,6 @@
 
 #include <stdio.h>
-#include "../src/tipos.h"
+#include "../../src/tipos.h"
 
 /* Verifica las estructuras y enumeraciones del sistema. */
 int main(void) {

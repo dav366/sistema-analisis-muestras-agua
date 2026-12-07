@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <string.h>
 
-#include "../src/muestras.h"
+#include "../../src/muestras.h"
 
 /* Contadores de resultados de las pruebas. */
 static int aprobadas = 0;

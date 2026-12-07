@@ -2,8 +2,8 @@
 #include <stdio.h>
 #include <string.h>
 
-#include "../src/diagnostico.h"
-#include "../src/analisis.h"
+#include "../../src/diagnostico.h"
+#include "../../src/analisis.h"
 
 /* ============================================================
  *  PRUEBAS DEL MODULO DE DIAGNOSTICO
