@@ -216,3 +216,36 @@ La lógica de análisis y diagnóstico permanece implementada en C. Python se ut
 Los criterios utilizados en los casos de prueba son simulados y sirven para verificar el funcionamiento del programa. No representan necesariamente límites establecidos por una normativa oficial.
 
 El diagnóstico generado es una herramienta de apoyo para interpretar los resultados registrados. No constituye una certificación sanitaria ni garantiza por sí solo la potabilidad del agua.
+
+## 10. Historial de commits
+
+- `05753c9` | 01/12/2026 23:32 | Preparando la estructura inicial del proyecto
+- `cbe5fe1` | 01/12/2026 23:42 | Creando .gitkeep
+- `d43b8fa` | 01/12/2026 23:45 | Incorporando la propuesta inicial del proyecto
+- `7e5c23e` | 01/12/2026 23:45 | Eliminando el .gitkeep
+- `8ee55c0` | 02/12/2026 18:04 | Documentando la arquitectura inicial del sistema
+- `8f31e75` | 02/12/2026 18:28 | Definiendo las estructuras de datos del sistema
+- `19b99d6` | 02/12/2026 19:56 | Verificando las estructuras de datos del sistema
+- `7d4da65` | 02/12/2026 20:58 | Implementando la administración de muestras
+- `e10c163` | 02/12/2026 21:51 | Implementando el módulo de análisis de resultados
+- `ea62332` | 02/12/2026 23:03 | Corrigiendo la validación de muestras
+- `0712418` | 03/12/2026 00:08 | Fortaleciendo las pruebas del módulo de análisis
+- `b2e9051` | 03/12/2026 00:42 | Preparando la interfaz del módulo de almacenamiento
+- `569ff28` | 03/12/2026 00:54 | Validando los datos del almacenamiento persistente
+- `053f525` | 03/12/2026 03:25 | Implementando el almacenamiento persistente
+- `88dddcb` | 04/12/2026 00:24 | Definiendo la interfaz del diagnóstico
+- `fad9af5` | 04/12/2026 00:25 | Implementando el módulo de diagnóstico
+- `4d330c0` | 04/12/2026 00:34 | Validando el módulo de diagnóstico
+- `a963c52` | 04/12/2026 00:41 | Definiendo la interfaz del módulo de informes
+- `477a325` | 04/12/2026 01:08 | Validando el módulo de informes
+- `6623200` | 06/12/2026 15:50 | Preparando la estructura del programa principal
+- `ffb4de1` | 06/12/2026 16:04 | Implementando el menú principal del sistema
+- `95a3c73` | 06/12/2026 17:28 | Implementando la navegación de los submenús
+- `8527279` | 06/12/2026 20:37 | Integrando los menús de diagnóstico e informes
+- `31256b8` | 06/12/2026 22:22 | Incorporando ordenamiento alfabético de muestras
+- `157eccb` | 06/12/2026 22:55 | Reorganizando las pruebas unitarias
+- `aeef194` | 06/12/2026 22:57 | Implementando el ejecutor de pruebas automatizadas
+- `492e7b5` | 06/12/2026 23:17 | Agregando casos de prueba automatizados
+- `0b7d459` | 06/12/2026 23:36 | Implementando la evaluación automatizada con Python
+- `6093d43` | 06/12/2026 23:37 | Normalizando los finales de línea del evaluador
+- `6e1500a` | 06/12/2026 23:57 | Documentando el proyecto en el README
