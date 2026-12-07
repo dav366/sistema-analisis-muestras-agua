@@ -410,12 +410,25 @@ static void registrar_muestra(
     printf("Parámetros inicializados: %d\n", TOTAL_PARAMETROS);
 }
 
+/*
+ * Consulta las muestras registradas en orden alfabético
+ * ascendente según su código.
+ *
+ * Se utiliza un arreglo auxiliar de punteros y el algoritmo
+ * de ordenamiento de burbuja. De esta manera, no se modifican
+ * los arreglos originales ni la relación entre cada muestra
+ * y sus resultados de análisis.
+ */
 static void consultar_muestras(
     const Muestra muestras[],
     int cantidad
 )
 {
+    const Muestra *ordenadas[MAX_MUESTRAS];
+    const Muestra *auxiliar;
+
     int i;
+    int j;
 
     printf("\n============================================\n");
     printf("             MUESTRAS REGISTRADAS\n");
@@ -426,20 +439,48 @@ static void consultar_muestras(
         return;
     }
 
+    if (cantidad > MAX_MUESTRAS) {
+        printf("\nError: la cantidad de muestras no es válida.\n");
+        return;
+    }
+
+    /* Inicializa el arreglo auxiliar de punteros. */
+    for (i = 0; i < cantidad; i++) {
+        ordenadas[i] = &muestras[i];
+    }
+
+    /* Ordena los punteros por código mediante burbuja. */
+    for (i = 0; i < cantidad - 1; i++) {
+        for (j = 0; j < cantidad - i - 1; j++) {
+
+            if (strcmp(
+                    ordenadas[j]->codigo,
+                    ordenadas[j + 1]->codigo
+                ) > 0) {
+
+                auxiliar = ordenadas[j];
+                ordenadas[j] = ordenadas[j + 1];
+                ordenadas[j + 1] = auxiliar;
+            }
+        }
+    }
+
+    /* Presenta las muestras en el orden obtenido. */
     for (i = 0; i < cantidad; i++) {
         printf("\n--------------------------------------------\n");
         printf("Muestra #%d\n", i + 1);
         printf("--------------------------------------------\n");
-        printf("Código: %s\n", muestras[i].codigo);
-        printf("Nombre: %s\n", muestras[i].nombre);
-        printf("Fecha: %s\n", muestras[i].fecha);
-        printf("Lugar: %s\n", muestras[i].lugar);
-        printf("Fuente: %s\n", fuente_texto(muestras[i].fuente));
-        printf("Uso previsto: %s\n", uso_texto(muestras[i].uso));
+        printf("Código: %s\n", ordenadas[i]->codigo);
+        printf("Nombre: %s\n", ordenadas[i]->nombre);
+        printf("Fecha: %s\n", ordenadas[i]->fecha);
+        printf("Lugar: %s\n", ordenadas[i]->lugar);
+        printf("Fuente: %s\n", fuente_texto(ordenadas[i]->fuente));
+        printf("Uso previsto: %s\n", uso_texto(ordenadas[i]->uso));
     }
 
     printf("\n--------------------------------------------\n");
     printf("Total de muestras: %d\n", cantidad);
+    printf("Orden: alfabético por código.\n");
 }
 
 static void eliminar_muestra(
